@@ -13,4 +13,4 @@ DadAnimations = " Name Of Animation ",
 BF2Animations = " Name Of Animation ", -- this is for when you want a second character standing next to the first BF
 Dad2Animations = " Name Of Animation ", -- Same thing just on the other side of the stage
 ```
-More info on [SongIDs](SongIDs.md)
+More info on [SongIDs](https://github.com/Piper0007/YAFN-Banana-Edition/blob/main/API/SongIDs.md)
