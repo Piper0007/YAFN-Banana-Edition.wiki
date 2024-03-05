@@ -31,3 +31,5 @@ For example:
 	"player2": "BF"
 }
 ```
+# Adding Animated Icons [Unfinished]
+This involves adding "NormalXMLArgs", "DeadXMLArgs", and possibly "WinningXMLArgs".
