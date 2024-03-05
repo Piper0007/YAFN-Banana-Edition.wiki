@@ -8,8 +8,11 @@ Because Roblox is just amazing, most of or even all the sounds in the game may n
 If you have used the YAFN engine before and are familiar with how to use it, the main things that you need to read about are events, animations, SongIDs, note splashes, modcharts, and icons. As all of those things are different, improved, or are entirely new features. Basically, I can just say that a lot of stuff is new, but I have made sure that old YAFN created items can be used with the engine, which is why the engine is an extension of YAFN engine and not something new entirely on its own.
 
 Here are some links that might be helpful:
-- [Adding Animations](AddingAnimations.md)
-- [Adding/Applying Icons](Adding%5CApplying%20Icons.md)
-- [Adding/Modifying Songs](AddingModifyingSongs.md)
-- [Adding Custom Noteskins/Notesplashes](AddingCustomNoteskins.md)
-- [Error Handling (Unfinished)](ErrorHandling.md)
+- [Adding Animations](https://github.com/Piper0007/YAFN-Banana-Edition/wiki/Adding-Animations)
+- [Adding/Applying Icons](https://github.com/Piper0007/YAFN-Banana-Edition/wiki/Adding-Applying-Icons)
+- [Adding/Modifying Songs](https://github.com/Piper0007/YAFN-Banana-Edition/wiki/Adding-Modifying-Songs)
+- [Adding Custom Noteskins/Notesplashes](https://github.com/Piper0007/YAFN-Banana-Edition/wiki/Adding-Custom-Notes-Splashes)
+- [Adding/Creating Maps](https://github.com/Piper0007/YAFN-Banana-Edition/wiki/Adding---Creating-Maps)
+- [XML Data](https://github.com/Piper0007/YAFN-Banana-Edition/wiki/XML-Data)
+- [Scale Factor](https://github.com/Piper0007/YAFN-Banana-Edition/wiki/Getting-Scale-Factor)
+- [Error Handling (Unfinished)](https://github.com/Piper0007/YAFN-Banana-Edition/wiki/Error-Handling)
