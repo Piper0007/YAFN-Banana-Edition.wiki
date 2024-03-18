@@ -16,3 +16,6 @@ Here are some links that might be helpful:
 - [XML Data](https://github.com/Piper0007/YAFN-Banana-Edition/wiki/XML-Data)
 - [Scale Factor](https://github.com/Piper0007/YAFN-Banana-Edition/wiki/Getting-Scale-Factor)
 - [Error Handling (Unfinished)](https://github.com/Piper0007/YAFN-Banana-Edition/wiki/Error-Handling)
+
+Additional Documents:
+- [Scripting/Modchart Documentation](https://github.com/Piper0007/YAFN-Banana-Edition/blob/main/API/Modchart.md)
